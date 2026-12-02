@@ -193,7 +193,7 @@ fn phase_depot_readiness(v: &mut ValidationResult) {
     );
 
     let nucleus_graph =
-        ecoprimals_root().map(|r| r.join("springs/primalSpring/graphs/nucleus_complete.toml"));
+        ecoprimals_root().map(|r| r.join("syntheticChemistry/primalSpring/graphs/nucleus_complete.toml"));
     v.check_bool(
         "depot:nucleus_graph_exists",
         nucleus_graph.as_ref().is_some_and(|p| p.exists()),
@@ -201,7 +201,7 @@ fn phase_depot_readiness(v: &mut ValidationResult) {
     );
 
     let nest_graph =
-        ecoprimals_root().map(|r| r.join("springs/primalSpring/graphs/nest_atomic.toml"));
+        ecoprimals_root().map(|r| r.join("syntheticChemistry/primalSpring/graphs/nest_atomic.toml"));
     v.check_bool(
         "depot:nest_graph_exists",
         nest_graph.as_ref().is_some_and(|p| p.exists()),

@@ -24,9 +24,9 @@ use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
 const DISPATCH_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
 );
-const BENCHMARK_RS: &str = include_str!("../../../../../../primals/songBird/src/benchmark.rs");
+const BENCHMARK_RS: &str = include_str!("../../../../../../ecoPrimals/songBird/src/benchmark.rs");
 
 /// Scenario metadata and entry point.
 pub const SCENARIO: Scenario = Scenario {

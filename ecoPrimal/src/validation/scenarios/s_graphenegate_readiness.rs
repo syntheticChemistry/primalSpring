@@ -184,7 +184,7 @@ fn check_toadstool_socket_cleanup() -> bool {
     let Some(root) = ecoprimals_root() else {
         return false;
     };
-    let toadstool_root = root.join("primals/toadStool");
+    let toadstool_root = root.join("ecoPrimals/toadStool");
     if !toadstool_root.is_dir() {
         return false;
     }

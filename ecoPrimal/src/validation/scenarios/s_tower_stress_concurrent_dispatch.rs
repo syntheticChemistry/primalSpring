@@ -26,7 +26,7 @@ use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track
 
 const REGISTRY_TOML: &str = include_str!("../../../../config/capability_registry.toml");
 const DISPATCH_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
 );
 
 /// Scenario metadata and entry point.

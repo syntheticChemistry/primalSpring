@@ -23,16 +23,16 @@ use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track
 
 const REGISTRY_TOML: &str = include_str!("../../../../config/capability_registry.toml");
 const DISPATCH_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
 );
 const METHOD_GATE_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-orchestrator/src/ipc/pure_rust_server/method_gate/caller.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-orchestrator/src/ipc/pure_rust_server/method_gate/caller.rs"
 );
 const METHOD_GATE_GATE_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-orchestrator/src/ipc/pure_rust_server/method_gate/gate.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-orchestrator/src/ipc/pure_rust_server/method_gate/gate.rs"
 );
 const CAPABILITY_PROPAGATION_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/handlers/mesh_handler/capability_propagation.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/handlers/mesh_handler/capability_propagation.rs"
 );
 
 /// Scenario metadata and entry point.

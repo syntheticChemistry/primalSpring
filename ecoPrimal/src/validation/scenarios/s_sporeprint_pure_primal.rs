@@ -65,6 +65,8 @@ fn find_sporeprint_root() -> Option<PathBuf> {
 
 fn find_deploy_graph() -> Option<PathBuf> {
     let candidates = [
+        PathBuf::from("../../../protoKarya/cellMembrane/ingested/projectNUCLEUS/graphs/sporeprint_composition.toml"),
+        PathBuf::from("../../../../protoKarya/cellMembrane/ingested/projectNUCLEUS/graphs/sporeprint_composition.toml"),
         PathBuf::from("../../gardens/projectNUCLEUS/graphs/sporeprint_composition.toml"),
         PathBuf::from("../gardens/projectNUCLEUS/graphs/sporeprint_composition.toml"),
     ];

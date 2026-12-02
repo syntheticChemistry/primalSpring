@@ -23,7 +23,7 @@ use crate::composition::CompositionContext;
 use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
-const BENCHMARK_RS: &str = include_str!("../../../../../../primals/songBird/src/benchmark.rs");
+const BENCHMARK_RS: &str = include_str!("../../../../../../ecoPrimals/songBird/src/benchmark.rs");
 
 /// Scenario metadata and entry point.
 pub const SCENARIO: Scenario = Scenario {

@@ -27,13 +27,13 @@ use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
 const NEGOTIATION_SRC: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/negotiation.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/negotiation.rs"
 );
 const HANDSHAKE_SRC: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/btsp_handshake/mod.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/btsp_handshake/mod.rs"
 );
 const SESSION_SRC: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/btsp_handshake/session.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/btsp_handshake/session.rs"
 );
 
 /// Scenario metadata and entry point.

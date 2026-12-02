@@ -24,16 +24,16 @@ use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
 const SOCKET_DISCOVERY_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-crypto-provider/src/socket_discovery.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-crypto-provider/src/socket_discovery.rs"
 );
 const PLATFORM_UNIX_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/platform/unix.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/platform/unix.rs"
 );
 const METHOD_GATE_CALLER_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-orchestrator/src/ipc/pure_rust_server/method_gate/caller.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-orchestrator/src/ipc/pure_rust_server/method_gate/caller.rs"
 );
 const BEARDOG_SERVER_SRC: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/server.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/server.rs"
 );
 
 /// Scenario metadata and entry point.

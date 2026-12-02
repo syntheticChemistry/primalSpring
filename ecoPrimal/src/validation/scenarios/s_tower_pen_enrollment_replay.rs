@@ -22,16 +22,16 @@ use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
 const ENROLLMENT_HANDLER: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/handler.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/handler.rs"
 );
 const ENROLLMENT_CONFIG: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/config.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/config.rs"
 );
 const ENROLLMENT_REPLAY: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/replay_cache.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/replay_cache.rs"
 );
 const ENROLLMENT_CRYPTO: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/crypto.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/enrollment/crypto.rs"
 );
 
 /// Scenario metadata and entry point.

@@ -21,13 +21,13 @@ use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
 const DISPATCH_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/service/capability_dispatch.rs"
 );
 const SOCKET_DISCOVERY_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-crypto-provider/src/socket_discovery.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-crypto-provider/src/socket_discovery.rs"
 );
 const STARTUP_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-orchestrator/src/app/startup_orchestration.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-orchestrator/src/app/startup_orchestration.rs"
 );
 
 /// Scenario metadata and entry point.

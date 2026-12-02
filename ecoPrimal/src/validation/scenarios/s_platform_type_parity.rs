@@ -53,7 +53,7 @@ const GATE_PLATFORMS: &[(&str, &str, &str)] = &[
     ("westGate", "linux", "x86_64-unknown-linux-musl"),
 ];
 
-const ARCH_RS_PATH: &str = "gardens/cellMembrane/crates/cellmembrane-types/src/arch.rs";
+const ARCH_RS_PATH: &str = "protoKarya/cellMembrane/crates/cellmembrane-types/src/arch/mod.rs";
 
 /// Execute this scenario's validation phases.
 pub fn run(v: &mut ValidationResult, ctx: &mut CompositionContext) {

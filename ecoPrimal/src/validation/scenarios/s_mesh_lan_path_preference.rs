@@ -30,7 +30,7 @@ use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track
 
 const MESH_TOML: &str = include_str!("../../../../config/mesh_topology.toml");
 const MESH_HANDLER_SRC: &str = include_str!(
-    "../../../../../../primals/songBird/crates/songbird-universal-ipc/src/handlers/mesh_handler/mod.rs"
+    "../../../../../../ecoPrimals/songBird/crates/songbird-universal-ipc/src/handlers/mesh_handler/mod.rs"
 );
 
 /// Scenario registration metadata.

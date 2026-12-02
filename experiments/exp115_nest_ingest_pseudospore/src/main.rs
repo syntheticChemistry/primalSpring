@@ -57,6 +57,7 @@ fn phase_ownership_matrix(v: &mut ValidationResult) {
     );
 
     let core_paths = [
+        "../../../../ecoPrimals/loamSpine/ingested/lithoSpore/crates/pseudospore-core/Cargo.toml",
         "../../gardens/lithoSpore/crates/pseudospore-core/Cargo.toml",
         "../../../gardens/lithoSpore/crates/pseudospore-core/Cargo.toml",
     ];
@@ -68,6 +69,7 @@ fn phase_ownership_matrix(v: &mut ValidationResult) {
     );
 
     let gateway_paths = [
+        "../../../../ecoPrimals/biomeOS/crates/biomeos/src/modes/nucleus_ingest.rs",
         "../../primals/biomeOS/crates/biomeos/src/modes/nucleus_ingest.rs",
         "../../../primals/biomeOS/crates/biomeos/src/modes/nucleus_ingest.rs",
     ];

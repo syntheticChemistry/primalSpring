@@ -23,10 +23,10 @@ use crate::validation::ValidationResult;
 use crate::validation::scenarios::registry::{Scenario, ScenarioMeta, Tier, Track};
 
 const BTSP_SERVER_SRC: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/server.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/server.rs"
 );
 const BTSP_HANDLER_SRC: &str = include_str!(
-    "../../../../../../primals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/mod.rs"
+    "../../../../../../ecoPrimals/bearDog/crates/beardog-tunnel/src/unix_socket_ipc/handlers/btsp/mod.rs"
 );
 
 /// Scenario metadata and entry point.
